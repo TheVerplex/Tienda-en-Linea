@@ -1,0 +1,36 @@
+# Entorno virtual
+venv/
+env/
+
+# Base de datos
+db.sqlite3
+
+# Variables de entorno
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Django
+*.log
+local_settings.py
+media/
+staticfiles/
+
+# Cobertura
+.coverage
+htmlcov/
+
+# PyCharm
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
